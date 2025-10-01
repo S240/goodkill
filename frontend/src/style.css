@@ -1,0 +1,6 @@
+/* 使用 CDN Tailwind 后，这里只保留可选自定义覆盖 */
+body { background:#fff; color:#1f2937; -webkit-font-smoothing:antialiased; }
+::-webkit-scrollbar { width:8px; height:8px; }
+::-webkit-scrollbar-track { background:#f9fafb; }
+::-webkit-scrollbar-thumb { background:#d1d5db; border-radius:4px; }
+::-webkit-scrollbar-thumb:hover { background:#9ca3af; }

@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: Anoe
+  servlet:
+    multipart:
+      max-file-size: 50MB
+      max-request-size: 50MB
+  profiles:
+    active: dev
+mybatis:
+  mapper-locations: classpath:mapper/*.xml
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+  type-aliases-package: com.shl.anote.entity.custom
+  type-handlers-package: com.shl.anote.typehandler
